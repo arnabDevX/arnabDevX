@@ -28,12 +28,6 @@ I am a passionate electronics engineering student deeply interested in exploring
 </p>
 
 
-<br>
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Google Earth Engine](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=flat-square&logo=googleearth&logoColor=white)
-
----
-
 
 ### 📊 GitHub Stats
 
@@ -44,5 +38,5 @@ I am a passionate electronics engineering student deeply interested in exploring
 
 ### Connect with Me
 
-- **LinkedIn:** [Arnab Ghosh](https://linkedin.com/in/YOUR-LINKEDIN)
-- **Email:** [YOUR-EMAIL@example.com](mailto:YOUR-EMAIL@example.com)
+- **LinkedIn:** [Arnab Ghosh](https://linkedin.com/in/arnab-ghosh-767003319)
+- **Email:** [YOUR-EMAIL@example.com](mailto:arnab29g05@gmail.com)
