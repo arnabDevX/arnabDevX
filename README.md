@@ -27,7 +27,7 @@ I am a passionate electronics engineering student deeply interested in exploring
   <img src="https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=flat-square&logo=googleearth&logoColor=white" alt="Google Earth Engine" />
 </p>
 
-
+---
 
 ### 📊 GitHub Stats
 
@@ -39,4 +39,4 @@ I am a passionate electronics engineering student deeply interested in exploring
 ### Connect with Me
 
 - **LinkedIn:** [Arnab Ghosh](https://linkedin.com/in/arnab-ghosh-767003319)
-- **Email:** [YOUR-EMAIL@example.com](mailto:arnab29g05@gmail.com)
+- **Email:** [arnab29g05@gmail.com](mailto:YOUR-EMAIL@example.com)
