@@ -11,25 +11,12 @@
 ---
 
 ### 👨‍💻 About Me
-- 🎓 Pursuing **B.Tech in Electronics and Communication Engineering** at **Heritage Institute of Technology, Kolkata**.
-- 🏆 **Winner, Smart India Hackathon (SIH) 2025 Grand Finale** (Team Waterloo).
-- ⚡ I like bridging hardware physics with software
+I am a passionate electronics engineering student deeply interested in exploring emerging technologies in VLSI design sections and applying neural networks for next-gen 5G systems along with building end-to-end engineering solutions where hardware physics meets intelligent software. 
 
 ---
 
 ### 🏆 Key Achievements
 - **🥇 Smart India Hackathon (SIH) 2025 Winner:** Led development on *KhananNetra*, SAR-based offline Deep Learning pipeline for detecting illegal mining activities using geospatial data analysis.
-
-
----
-
-### 🛠️ Featured Projects
-
-#### 📡 [Adaptive 4-Element ULA Beamforming (`Project_beamforming`)](https://github.com/arnabDevX/Project_beamforming)
-*An AI-assisted 5G/RF receive beamforming system operating at 2.4 GHz, 2.5 GHz, and 3.5 GHz.*
-- Automated **ANSYS HFSS** source excitations and Embedded Element Pattern (EEP) exports via **PyAEDT**.
-- Built a **PyTorch (`BeamformingNet`)** pipeline integrating **MUSIC DOA estimation** and **DeepMIMO** datasets to steer main lobes toward targets while placing deep nulls toward jammers.
-
 
 ---
 
