@@ -3,7 +3,6 @@
 # Hi, I'm Arnab Ghosh 👋
 ### B.Tech ECE Undergrad | Full-Stack Web Developer | RF & AI-Driven Signal Processing
 
-[![GitHub](https://img.shields.io/badge/GitHub-arnabDevX-181717?style=for-the-badge&logo=github)](https://github.com/arnabDevX)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/arnab-ghosh-767003319)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arnab29g05@gmail.com)
 
