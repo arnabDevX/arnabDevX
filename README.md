@@ -1,12 +1,6 @@
-<div align="center">
+<div align="left">
 
 # Hi, I'm Arnab Ghosh 👋
-### B.Tech ECE Undergrad | Full-Stack Web Developer | RF & AI-Driven Signal Processing
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/arnab-ghosh-767003319)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arnab29g05@gmail.com)
-
-</div>
 
 ---
 
@@ -49,3 +43,8 @@ I am a passionate electronics engineering student deeply interested in exploring
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=arnabDevX&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
 </div>
+
+### Connect with Me
+
+- **LinkedIn:** [Arnab Ghosh](https://linkedin.com/in/YOUR-LINKEDIN)
+- **Email:** [YOUR-EMAIL@example.com](mailto:YOUR-EMAIL@example.com)
